@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/modellab.tsx","./src/components/operations.tsx","./src/components/predictionlab.tsx","./src/lib/api.ts"],"version":"5.7.3"}

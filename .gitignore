@@ -1,0 +1,52 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node dependencies
+node_modules/
+
+# Frontend build output
+frontend/dist/
+
+# Python build output
+build/
+dist/
+*.egg-info/
+
+# ML uploaded datasets and trained models
+ml/data/raw/*
+ml/artifacts/*
+
+# Keep placeholder files if present
+!ml/data/raw/.gitkeep
+!ml/artifacts/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
